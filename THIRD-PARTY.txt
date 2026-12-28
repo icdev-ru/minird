@@ -4,6 +4,11 @@ MiniRD: сторонние компоненты
 В MiniRD.exe входят перечисленные ниже библиотеки. Их права принадлежат авторам. Лицензия MiniRD на них не
 распространяется: у каждой своя, и она действует полностью.
 
+Этот список относится к MiniRD.exe для Windows 10 и 11. В сборках для Windows 7 и Linux часть библиотек другая. Полный
+список, тексты лицензий и способ замены лежат в файле THIRD-PARTY.txt внутри архива каждой сборки. Исходные тексты
+FFmpeg и libvpx для них: ffmpeg-win7-src.zip (Windows 7) и ffmpeg-src-linux.zip (Linux) на странице
+https://github.com/icdev-ru/minird/releases
+
   Python 3.12                    PSF License 2.0       https://www.python.org
   Qt 6.8.3                       LGPL-3.0              https://www.qt.io
   PySide6 и Shiboken 6.8.3       LGPL-3.0              https://doc.qt.io/qtforpython-6/
