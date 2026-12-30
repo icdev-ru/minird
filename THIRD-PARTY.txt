@@ -8,6 +8,7 @@ MiniRD: сторонние компоненты
 список, тексты лицензий и способ замены лежат в файле THIRD-PARTY.txt внутри архива каждой сборки. Исходные тексты
 FFmpeg и libvpx для них: ffmpeg-win7-src.zip (Windows 7) и ffmpeg-src-linux.zip (Linux) на странице
 https://github.com/icdev-ru/minird/releases
+Библиотеки версии для Android и их лицензии показывает сама программа: «Настройки», «О программе», «Лицензии».
 
   Python 3.12                    PSF License 2.0       https://www.python.org
   Qt 6.8.3                       LGPL-3.0              https://www.qt.io
