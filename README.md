@@ -1,4 +1,4 @@
-# MiniRD
+# MiniRD (Mini Remote Desktop)
 
 ![MiniRD](screenshot.png)
 
